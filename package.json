@@ -5,7 +5,7 @@
   "description": "Intentionally vulnerable demo for Raccoon pnpm lockfile fix PRs. Do not deploy.",
   "main": "index.js",
   "dependencies": {
-    "lodash": "4.17.20",
+    "lodash": "4.18.0",
     "minimist": "1.2.5"
   }
 }
