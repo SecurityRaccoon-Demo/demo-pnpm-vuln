@@ -17,6 +17,9 @@ importers:
       semver:
         specifier: 7.3.7
         version: 7.3.7
+      ws:
+        specifier: 7.4.5
+        version: 7.4.5
 
 packages:
 
@@ -35,6 +38,18 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
+  ws@7.4.5:
+    resolution: {integrity: sha512-xzyu3hFvomRfXKH8vOFMU3OguG6oOvhXMo3xsGy3xWExqaM2dxBbVxuD99O7m3ZUFMvvscsZDqxfgMaRr/Nr1g==}
+    engines: {node: '>=8.3.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: ^5.0.2
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   yallist@4.0.0:
     resolution: {integrity: sha512-3wdGidZyq5PB084XLES5TpOSRA3wjXAlIWMhum2kRcv/41Sn2emQ0dycQW4uZXLejwKvg6EsvbdlVL+FYEct7A==}
 
@@ -51,5 +66,7 @@ snapshots:
   semver@7.3.7:
     dependencies:
       lru-cache: 6.0.0
+
+  ws@7.4.5: {}
 
   yallist@4.0.0: {}
